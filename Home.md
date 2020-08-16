@@ -12,7 +12,7 @@ Name it as you want and give it an App icon (this will be the default avatar ima
 
 ## 2. Add the bot to your discord server
 
-Copy your client ID from the "General Information" tab and enter it on **[this](https://discordapi.com/permissions.htmll#51200)** page, then click the generated link below and select the server you want the bot in (you need Administrator permissions to add a bot!).
+Copy your client ID from the "General Information" tab and enter it on **[this](https://discordapi.com/permissions.html#51200)** page, then click the generated link below and select the server you want the bot in (you need Administrator permissions to add a bot!).
 The bot itself requires permissions to modify webhooks, send and read messages, manage roles and manage channels.
 
 
