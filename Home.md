@@ -10,6 +10,10 @@ Open https://discordapp.com/developers/applications/ and click on "New Applicati
 
 Name it as you want and give it an App icon (this will be the default avatar image of the Bot). Then on the left side, click on "Bot" and then on the right, click "Add Bot".
 
+### Temporary Workaround:
+
+To fix the bot not loading completely, enable server memebers intent on this page! This will only be required till next update
+
 ## 2. Add the bot to your discord server
 
 Copy your client ID from the "General Information" tab and enter it on **[this](https://discordapi.com/permissions.html#51200)** page, then click the generated link below and select the server you want the bot in (you need Administrator permissions to add a bot!).
